@@ -1,0 +1,3 @@
+Variant,Test accuracy,Mean gates >= 0.5 per unit,Mean gate,Selected epoch
+With all penalties,0.9824561403508771,6.166666666666667,0.40579476952552795,197
+Without penalties,0.9824561403508771,29.166666666666668,0.644170343875885,197

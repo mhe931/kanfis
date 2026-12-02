@@ -1,0 +1,18 @@
+{
+  "split_seed": 42,
+  "model_seed": 42,
+  "minibatch_seed": 2026,
+  "features": 30,
+  "rules": 12,
+  "basis": 2,
+  "epochs": 200,
+  "learning_rate": 0.004,
+  "batch_size": 64,
+  "patience": 28,
+  "patience_min_delta": 0.00015,
+  "entropy_weight": 0.0015,
+  "mean_gate_weight": 0.25,
+  "distinctness_weight": 0.0008,
+  "gate_summary_threshold": 0.5,
+  "probability_threshold": 0.5
+}

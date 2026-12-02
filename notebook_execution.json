@@ -1,0 +1,94 @@
+{
+  "execution": {
+    "method": "sequential plain-Python in-process exec; actual stdout/PNG captured",
+    "reason": "workspace prohibits Jupyter kernel sockets",
+    "code_cells_executed": 14,
+    "all_code_cells_passed": true
+  },
+  "cells": [
+    {
+      "cell_index": 2,
+      "execution_count": 1,
+      "seconds": 3.260065157000099,
+      "status": "executed"
+    },
+    {
+      "cell_index": 4,
+      "execution_count": 2,
+      "seconds": 0.009117095999954472,
+      "status": "executed"
+    },
+    {
+      "cell_index": 5,
+      "execution_count": 3,
+      "seconds": 0.12459873400007382,
+      "status": "executed"
+    },
+    {
+      "cell_index": 7,
+      "execution_count": 4,
+      "seconds": 0.00611331599998266,
+      "status": "executed"
+    },
+    {
+      "cell_index": 9,
+      "execution_count": 5,
+      "seconds": 8.67586259299992,
+      "status": "executed"
+    },
+    {
+      "cell_index": 11,
+      "execution_count": 6,
+      "seconds": 0.023333456999807822,
+      "status": "executed"
+    },
+    {
+      "cell_index": 12,
+      "execution_count": 7,
+      "seconds": 0.28205654799990043,
+      "status": "executed"
+    },
+    {
+      "cell_index": 13,
+      "execution_count": 8,
+      "seconds": 0.3419255950000206,
+      "status": "executed"
+    },
+    {
+      "cell_index": 14,
+      "execution_count": 9,
+      "seconds": 0.1633273550000922,
+      "status": "executed"
+    },
+    {
+      "cell_index": 16,
+      "execution_count": 10,
+      "seconds": 0.33585287699997934,
+      "status": "executed"
+    },
+    {
+      "cell_index": 17,
+      "execution_count": 11,
+      "seconds": 0.158036101000107,
+      "status": "executed"
+    },
+    {
+      "cell_index": 19,
+      "execution_count": 12,
+      "seconds": 0.11115552700016451,
+      "status": "executed"
+    },
+    {
+      "cell_index": 21,
+      "execution_count": 13,
+      "seconds": 0.006197110999892175,
+      "status": "executed"
+    },
+    {
+      "cell_index": 23,
+      "execution_count": 14,
+      "seconds": 0.006547809000039706,
+      "status": "executed"
+    }
+  ]
+}

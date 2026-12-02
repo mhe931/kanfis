@@ -1,0 +1,31 @@
+Feature,Mean gate
+worst texture,0.6826827
+mean texture,0.580595
+worst area,0.4819018
+mean concave points,0.4744966
+worst radius,0.46869695
+worst concave points,0.46668926
+worst symmetry,0.4597043
+worst concavity,0.44578227
+worst perimeter,0.44366452
+radius error,0.42305383
+mean concavity,0.4228662
+area error,0.4159267
+worst smoothness,0.410398
+fractal dimension error,0.39020327
+mean area,0.38466147
+mean smoothness,0.383399
+mean radius,0.38261375
+concave points error,0.37885237
+mean perimeter,0.3637775
+smoothness error,0.3562521
+compactness error,0.35320163
+mean compactness,0.35232416
+mean symmetry,0.35132185
+perimeter error,0.35118997
+symmetry error,0.34314573
+concavity error,0.33919206
+worst fractal dimension,0.33749613
+worst compactness,0.3298984
+mean fractal dimension,0.3061813
+texture error,0.29367378
